@@ -1,0 +1,30 @@
+# AI10X Product Landing Pages
+
+> AI 10X Business tools and digital products. One-time tools are sold on Ballwool; subscriptions and CloseFast AP Pro are sold on Gumroad. No income, ranking or sales guarantee is made for any product. The store page always shows the final price before payment.
+
+## Products
+
+- [MergeGuard AI](https://landing.ai10xbusiness.com/mergeguard-ai/): Catch leaked API keys and risky code patterns in your Python pull requests — before they get merged. Price: $29 (one-time · Ballwool).
+- [MergeGuard AI Subscription](https://landing.ai10xbusiness.com/mergeguard-subscription/): The same MergeGuard scanner, priced by duration — start at $5 for one month. Price: $5 (from · per month plans on Gumroad).
+- [BechoGo](https://landing.ai10xbusiness.com/bechogo/): You have the knowledge. BechoGo helps you turn it into a digital product you can actually sell. Price: $39 (one-time · Ballwool).
+- [GetPaidFast Pro](https://landing.ai10xbusiness.com/getpaidfast/): Stop chasing payments manually. Automatic invoice reminders that follow up until you are paid. Price: $5 (per month · Gumroad).
+- [CloseFast AP Pro](https://landing.ai10xbusiness.com/closefast-ap/): Duplicate invoice? Caught before payment — not after the money is gone. Price: $149 (one-time Pro · Gumroad).
+- [AEOForge Pro](https://landing.ai10xbusiness.com/aeoforge-pro/): ChatGPT is recommending your competitor — and maybe misquoting your price. AEOForge Pro catches it with dated evidence. Price: $59 (one-time · Ballwool).
+- [RankForge AI](https://landing.ai10xbusiness.com/rankforge-ai/): Be found, cited and quoted correctly by search engines and AI assistants — with proof, not hype. Price: $49 (one-time · Ballwool).
+- [Get Cited by AI](https://landing.ai10xbusiness.com/get-cited-by-ai/): Find out whether AI search tools mention, cite and recommend your brand — then fix what is holding you back. Price: $39 (one-time · Ballwool).
+- [CreatorCash System](https://landing.ai10xbusiness.com/creatorcash/): Blank-page content and messy sponsor pitches eat your week. CreatorCash gives solo creators a checked workflow. Price: $34 (one-time · Ballwool).
+- [ReplyFast Local](https://landing.ai10xbusiness.com/replyfast-local/): Salons, clinics and local services lose customers to slow replies. ReplyFast Local makes every reply fast and consistent. Price: $29 (one-time · Ballwool).
+- [10 Hours Back Workflow](https://landing.ai10xbusiness.com/10-hours-back/): Faster, cleaner Etsy listings — without publishing unchecked AI claims. Price: $24 (one-time · Ballwool).
+- [Brand Consistency Kit](https://landing.ai10xbusiness.com/brand-consistency-kit/): Every post looks different? That is why customers do not remember you. Price: $34 (one-time · Ballwool).
+- [Bilingual Marketing Launchpad](https://landing.ai10xbusiness.com/bilingual-marketing-launchpad/): Your customers speak Hindi. Your marketing speaks only English. That gap costs you sales conversations. Price: $39 (one-time · Ballwool).
+- [EtsyLaunch Pro](https://landing.ai10xbusiness.com/etsylaunch-pro/): Stop guessing why your Etsy shop is not converting. Start diagnosing it. Price: $39 (one-time · Ballwool).
+- [Pinterest Templates Bundle](https://landing.ai10xbusiness.com/pinterest-templates-bundle/): Create eye-catching, professional Pinterest pins in minutes — without starting from a blank page. Price: $29.99 (one-time · Ballwool).
+- [Freelancer Money Planner](https://landing.ai10xbusiness.com/freelancer-money-planner/): A money planner for freelancers — buy link is being re-verified before we send you anywhere. Price: — (price shown after link verification).
+- [DukaanDesk](https://landing.ai10xbusiness.com/dukaandesk/): Billing, udhaar, stock aur profit — ek hi jagah, Hindi-first, dukaan ke liye bana hua. Price: Coming soon (paid listing being finalised).
+- [Thekawala](https://landing.ai10xbusiness.com/thekawala/): Contractor ka hisaab, estimate aur extra-work approval — bina register ke jhanjhat ke. Price: Coming soon (price decided after phone testing).
+- [PinGo](https://landing.ai10xbusiness.com/pingo/): Turn Etsy listings into Pinterest-ready pins without manual copy-paste for every product. Price: Coming soon (price approval pending).
+
+## Company
+
+- [AI 10X Business](https://ai10xbusiness.com/): main website
+- Contact: ai10xbusiness@gmail.com
